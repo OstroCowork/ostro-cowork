@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Calibrated macOS icon shadow (no hazy pale fringe) -->
+    <filter id="appShadow" x="-15%" y="-12%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="arcShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#020617" flood-opacity="0.65" />
+    </filter>
+
+    <filter id="coreShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#020617" flood-opacity="0.6" />
+    </filter>
+
+    <filter id="orangeGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Deep Obsidian Titanium Squircle Base -->
+    <linearGradient id="bgBase" x1="120" y1="100" x2="900" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141F38" />
+      <stop offset="48%" stop-color="#0A101E" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+
+    <!-- Specular Top Glass Rim (clipped strictly inside squircle) -->
+    <linearGradient id="rimStroke" x1="512" y1="100" x2="512" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.30" />
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.14" />
+      <stop offset="75%" stop-color="#6366F1" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
+    </linearGradient>
+
+    <radialGradient id="ambientCyan" cx="35%" cy="30%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#3B82F6" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0A101E" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambientIndigo" cx="70%" cy="72%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0A101E" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Symmetrical Cyan -> Azure Sweep -->
+    <linearGradient id="cyanArcGrad" x1="280" y1="540" x2="620" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="45%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+
+    <!-- Symmetrical Indigo -> Royal Violet Sweep -->
+    <linearGradient id="indigoArcGrad" x1="740" y1="450" x2="340" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC" />
+      <stop offset="48%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+
+    <linearGradient id="cyanHighlight" x1="300" y1="420" x2="560" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Ostro Coral-Orange Orchestration Beacon -->
+    <linearGradient id="ostroBeaconGrad" x1="635" y1="310" x2="695" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA06B" />
+      <stop offset="55%" stop-color="#FF5E3A" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+
+    <!-- Platinum Terminal Mark -->
+    <linearGradient id="platinumGrad" x1="445" y1="445" x2="520" y2="575" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <clipPath id="squircleClip">
+      <rect x="100" y="100" width="824" height="824" rx="185" ry="185" />
+    </clipPath>
+  </defs>
+
+  <!-- Base macOS Squircle -->
+  <g filter="url(#appShadow)">
+    <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="url(#bgBase)" />
+  </g>
+
+  <g clip-path="url(#squircleClip)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#ambientCyan)" />
+    <rect x="100" y="100" width="824" height="824" fill="url(#ambientIndigo)" />
+
+    <!-- Subtle Orbital Telemetry Rings -->
+    <circle cx="512" cy="512" r="336" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1.5" />
+    <circle cx="512" cy="512" r="244" fill="none" stroke="#38BDF8" stroke-opacity="0.065" stroke-width="1.5" stroke-dasharray="5 9" />
+
+    <!-- Symmetrical Coworking "O" Orbital Arcs (center 512,512, mid-radius 204, width 72) -->
+    <!-- Lower-Right Indigo Arc (from -12 deg clockwise to 164 deg) -->
+    <g filter="url(#arcShadow)">
+      <path
+        d="M 712 470
+           A 204 204 0 0 1 316 568"
+        fill="none"
+        stroke="url(#indigoArcGrad)"
+        stroke-width="72"
+        stroke-linecap="round"
+      />
+    </g>
+
+    <!-- Upper-Left Cyan Arc (from 168 deg clockwise to -64 deg, stopping cleanly before Coral Beacon at -38 deg) -->
+    <g filter="url(#arcShadow)">
+      <path
+        d="M 312 554
+           A 204 204 0 0 1 601 329"
+        fill="none"
+        stroke="url(#cyanArcGrad)"
+        stroke-width="72"
+        stroke-linecap="round"
+      />
+      <!-- Crisp Specular Rim -->
+      <path
+        d="M 284 520
+           A 234 234 0 0 1 560 284"
+        fill="none"
+        stroke="url(#cyanHighlight)"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+    </g>
+
+    <!-- Coral-Orange Ostro Beacon seated squarely ON the orbital ring path at -34 deg (681, 398) -->
+    <g filter="url(#orangeGlow)">
+      <circle cx="678" cy="392" r="34" fill="url(#ostroBeaconGrad)" />
+    </g>
+    <circle cx="678" cy="392" r="12" fill="#FFF7ED" />
+
+    <!-- Optically Centered Terminal Command Mark ('>_') inside the "O" -->
+    <g filter="url(#coreShadow)">
+      <path
+        d="M 442 454
+           L 508 512
+           L 442 570"
+        fill="none"
+        stroke="url(#platinumGrad)"
+        stroke-width="28"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <line
+        x1="528"
+        y1="570"
+        x2="582"
+        y2="570"
+        stroke="#38BDF8"
+        stroke-width="26"
+        stroke-linecap="round"
+      />
+    </g>
+
+    <!-- Inner Glass Rim clipped inside squircle (zero edge fringe) -->
+    <rect x="101.5" y="101.5" width="821" height="821" rx="183.5" ry="183.5" fill="none" stroke="url(#rimStroke)" stroke-width="3" />
+  </g>
+</svg>

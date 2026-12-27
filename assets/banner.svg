@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Ostro Cowork App">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1224" />
+      <stop offset="52%" stop-color="#0A101E" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="22%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0A101E" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="85%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0A101E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cyanArc" x1="-80" y1="20" x2="40" y2="-75" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="indigoArc" x1="80" y1="-20" x2="-80" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="53" y1="-61" x2="81" y2="-33" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA06B" />
+      <stop offset="55%" stop-color="#FF5E3A" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.12" />
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.10" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1280" height="340" rx="24" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="1280" height="340" fill="url(#bg)" />
+    <rect width="1280" height="340" fill="url(#dots)" />
+    <rect width="1280" height="340" fill="url(#glowCyan)" />
+    <rect width="1280" height="340" fill="url(#glowIndigo)" />
+    
+    <g transform="translate(1090, 170) scale(0.92)">
+      <circle r="138" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1.5" />
+      <circle r="102" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="5 9" />
+      <path d="M 80 -18 A 82 82 0 0 1 -78 24" fill="none" stroke="url(#indigoArc)" stroke-width="26" stroke-linecap="round" />
+      <path d="M -80 18 A 82 82 0 0 1 36 -73" fill="none" stroke="url(#cyanArc)" stroke-width="26" stroke-linecap="round" />
+      <circle cx="67" cy="-47" r="14" fill="url(#coralGrad)" />
+      <circle cx="67" cy="-47" r="5" fill="#FFF7ED" />
+      <path d="M -28 -24 L 2 0 L -28 24" fill="none" stroke="#F8FAFC" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="8" y1="24" x2="32" y2="24" stroke="#38BDF8" stroke-width="10" stroke-linecap="round" />
+    </g>
+    <g transform="translate(96, 74)">
+      <rect width="272" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35" />
+      <circle cx="16" cy="14" r="4" fill="#FF5E3A" />
+      <text x="28" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#7DD3FC">MAIN APP · v5.1.3 STAGING</text>
+      <text x="0" y="84" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Ostro Cowork App</text>
+      <text x="0" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">Desktop (Electron + React 19 + TS) &amp; Web-Remote · Source publishes on final release.</text>
+    </g>
+    
+      <g transform="translate(96, 254)">
+        <rect width="196" height="52" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65" />
+        <text x="16" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#38BDF8">4-Plane Kernel</text>
+        <text x="16" y="40" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">IoC · Events · State · Intents</text>
+      </g>
+
+      <g transform="translate(308, 254)">
+        <rect width="196" height="52" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65" />
+        <text x="16" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#34D399">Zero-Trust</text>
+        <text x="16" y="40" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">OS Sandbox &amp; 5-Layer Check</text>
+      </g>
+
+      <g transform="translate(520, 254)">
+        <rect width="196" height="52" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65" />
+        <text x="16" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#A5B4FC">13 Gateways</text>
+        <text x="16" y="40" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">KV Cache &amp; Auto Failover</text>
+      </g>
+
+      <g transform="translate(732, 254)">
+        <rect width="196" height="52" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.65" />
+        <text x="16" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FB923C">MIT License</text>
+        <text x="16" y="40" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Final Build Incoming</text>
+      </g>
+    <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="23.25" fill="none" stroke="url(#rim)" stroke-width="1.5" />
+  </g>
+</svg>
